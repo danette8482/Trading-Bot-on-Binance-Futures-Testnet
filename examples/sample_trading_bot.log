@@ -1,0 +1,8 @@
+# Example log format after running MARKET + LIMIT orders locally.
+# Copy your real logs/trading_bot.log for submission.
+
+2026-05-21 10:15:32,100 - INFO - Request => Symbol: BTCUSDT, Side: BUY, Type: MARKET, Quantity: 0.001, Price: None
+2026-05-21 10:15:33,450 - INFO - Response => {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '97500.50', ...}
+
+2026-05-21 10:20:01,200 - INFO - Request => Symbol: BTCUSDT, Side: SELL, Type: LIMIT, Quantity: 0.001, Price: 95000
+2026-05-21 10:20:01,800 - INFO - Response => {'orderId': 123456790, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0', ...}
