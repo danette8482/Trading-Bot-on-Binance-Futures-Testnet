@@ -1,12 +1,23 @@
-venv/
-.env
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 .Python
-logs/
-.venv/
-env/
 *.egg-info/
 dist/
 build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and local runtime
+.env
+logs/
+
+# IDE / tools
+.idea/
+.vscode/
+.ruff_cache/
+.pytest_cache/
